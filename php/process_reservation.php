@@ -20,7 +20,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 }
 
 // Configuration email - À PERSONNALISER
-define('EMAIL_TO', 'contact@residencemadior.com'); // Email de destination
+define('EMAIL_TO', 'contact@residencemadior.sn'); // Email de destination
 define('EMAIL_FROM', 'noreply@residencemadior.com'); // Email d'envoi
 define('SITE_NAME', 'Résidence Madior');
 
